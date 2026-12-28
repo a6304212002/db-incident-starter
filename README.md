@@ -47,8 +47,16 @@ The paid Database Incident Runbook Kit adds runbooks for S1-S6, diagnostic SQL, 
 
 ## Related tools
 
-- https://github.com/a6304212002/incident-command-starter
-- https://github.com/a6304212002/git-recovery-starter
+Free starters in the ops and reliability set:
+
+- [On-Call & Incident Command Kit (free starter)](https://github.com/a6304212002/incident-command-starter): free MIT starter with a first 10 minutes response card, a short severity table, a blank postmortem template, and one synthetic timeline.
+- [Git Disaster Recovery Kit (free starter)](https://github.com/a6304212002/git-recovery-starter): free MIT starter with a read-only snapshot script and a recovery command card for the first hour after losing work in Git.
+- [Release Gate & Rollback Kit (free starter)](https://github.com/a6304212002/release-gate-starter): free offline MIT starter for a local pre-release check and a short rollback plan template.
+- [AI Coding Guardrails Kit (free starter)](https://github.com/a6304212002/agent-guardrails-starter): free MIT starter with plain-text AI coding guardrail rules and a zero-dependency Python pre-commit checker.
+
+## Support
+
+Contact the seller through the Gumroad product page or your Gumroad receipt.
 
 ## License
 
