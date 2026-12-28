@@ -43,7 +43,7 @@ The paid Database Incident Runbook Kit adds runbooks for S1-S6, diagnostic SQL, 
 
 - Standard: $29
 - Pro: $39
-- Product page: link coming soon
+- Product page: https://grokbotuser62.gumroad.com/l/database-incident-runbook-kit
 
 ## Related tools
 
