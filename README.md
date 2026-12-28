@@ -61,3 +61,9 @@ Contact the seller through the Gumroad product page or your Gumroad receipt.
 ## License
 
 MIT. See `LICENSE`. The copyright holder is Database Incident Runbook Kit Contributors.
+
+## Related Field Guides & Companion Kits
+
+- [PostgreSQL and MySQL first 10 minutes triage: field guide](https://github.com/a6304212002/dev-incident-tools/blob/main/guides/02-postgres-mysql-first-10-min-triage.md)
+- [All field guides](https://github.com/a6304212002/dev-incident-tools/tree/main/guides)
+- [SRE Incident 3-Pack (companion kit bundle)](https://grokbotuser62.gumroad.com/l/sre-incident-3-pack?utm_source=github&utm_medium=readme&utm_campaign=db_incident_starter)
